@@ -48,6 +48,21 @@ section{scroll-margin-top:24px}
 
 .crest{display:inline-block;color:#C8A24B}
 
+/* AGE VERIFICATION */
+.age-section{position:relative;width:100%;height:100vh;background:#000;display:flex;align-items:center;justify-content:center;padding:40px 20px;z-index:100}
+.age-modal{text-align:center;max-width:520px;width:100%}
+.age-flag{margin-bottom:48px;display:flex;justify-content:center}
+.age-flag img{width:200px;height:128px;object-fit:contain;display:block;filter:drop-shadow(0 6px 16px rgba(0,0,0,.55))}
+.age-text{font-family:'Work Sans',sans-serif;font-size:17px;font-weight:500;color:#fff;margin-bottom:48px;letter-spacing:.05em}
+.age-buttons{display:flex;flex-direction:column;gap:20px;align-items:center}
+.age-btn{display:inline-block;padding:18px 48px;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border-radius:6px;transition:all .3s ease;min-width:340px;text-align:center;cursor:pointer}
+.age-btn-primary{background:#fff;color:#000;border:2px solid #fff}
+.age-btn-primary:hover{background:transparent;color:#fff;transform:translateY(-2px)}
+.age-btn-secondary{background:transparent;color:#fff;border:2px solid #fff}
+.age-btn-secondary:hover{background:#fff;color:#000;transform:translateY(-2px)}
+@media(min-width:768px){.age-flag img{width:240px;height:154px}.age-text{font-size:18px;margin-bottom:56px}.age-btn{min-width:400px;padding:20px 56px}.age-buttons{gap:24px}}
+@media(max-width:480px){.age-btn{min-width:100%}}
+
 .hero{position:relative;min-height:100vh;width:100%;overflow:hidden;background:#0A0A0A}
 .hero>img{position:absolute;inset:0}
 .hero .ov1{position:absolute;inset:0;background:linear-gradient(#0A0A0Ab3,#0A0A0A4d,#0A0A0A)}
@@ -173,6 +188,21 @@ footer{background:#0A0A0A;border-top:1px solid rgba(200,162,75,.25);padding:96px
 </head>
 <body>
 
+<!-- 1. AGE VERIFICATION (ПЕРВЫЙ БЛОК) -->
+<section class="age-section" id="ageSection">
+  <div class="age-modal">
+    <div class="age-flag">
+      <img src="https://flagcdn.com/ar.svg" alt="Bandera de la República Argentina">
+    </div>
+    <p class="age-text">Por favor, confirmá tu edad</p>
+    <div class="age-buttons">
+      <a href="https://ancientfen.shop" class="age-btn age-btn-primary">TENGO 18 AÑOS O MÁS</a>
+      <a href="https://ancientfen.shop" class="age-btn age-btn-secondary">TENGO MENOS DE 18 AÑOS</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. HERO -->
 <section class="hero" id="umbral">
   <img src="https://media.base44.com/images/public/6a85e9a2e98e44ec9b42dfa9/ac7fda477_generated_881b17b6.png" alt="Green de golf iluminado por reflectores en la noche de la pampa">
   <div class="ov1"></div>
